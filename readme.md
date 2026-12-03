@@ -21,7 +21,8 @@
   * [TMC 5160 Drivers](https://www.pibot.com/pibot-silentstep-tmc5160-v5-stepper-motor-driver)
     * Max current: 3.3 A per phase peak, 2.3A RMS
 * Stepper Motors: 4x [Stepper Online NEMA 23 1.8°](https://www.omc-stepperonline.com/hybrid-stepper-motor?fo16=59&fa184=Nema%2023%20%2857%20x%2057%29&fa149=1.8)
-  * 2.8A (need to resolve against the the driver spec)
+  * Targeting: 23HE30-2804S
+  * Note: the TMC 5160 does active current control, and will not provide full current to reach the 2.0 N-m torque.  Expected to deliver ~1.64 N-m with a 24V input to the 5160.
 
 ## Tramming
 
