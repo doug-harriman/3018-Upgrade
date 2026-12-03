@@ -14,6 +14,15 @@
 |Electronics| SN04-N Proximity Switch | TBD | $3-5 ea | 3-8 | Not purchased yet | Count depends on implementation | |
 |Electronics| Stepper Motor + Driver | [Stepper Online](https://www.omc-stepperonline.com/ys-series-1-axis-stepper-cnc-kit-1-9nm-269-06oz-in-nema-23-stepper-motor-driver-1-dm542y-23hs30) | $32 ea | 4 | Not purchased yet |  | |
 
+### Drive Electronics Concepts
+
+* Controller: [PiBot FluidNC GRBLHA](https://www.pibot.com/cnc-laser-electronics/pibot-fluidnc-grblhal-esp32-s3-6-1-axis-cnc-controller-v5-88-ultra)
+  * All accessories.
+  * [TMC 5160 Drivers](https://www.pibot.com/pibot-silentstep-tmc5160-v5-stepper-motor-driver)
+    * Max current: 3.3 A per phase peak, 2.3A RMS
+* Stepper Motors: 4x [Stepper Online NEMA 23 1.8°](https://www.omc-stepperonline.com/hybrid-stepper-motor?fo16=59&fa184=Nema%2023%20%2857%20x%2057%29&fa149=1.8)
+  * 2.8A (need to resolve against the the driver spec)
+
 ## Tramming
 
 Reference: https://www.youtube.com/watch?v=XjA6Icjb8XY
