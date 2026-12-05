@@ -20,7 +20,9 @@
 - Vertical load: Max 35 kg
 - Maximum speed: 250mm/s
 - Ballscrew Repeat positioning accuracy: 0.03-0.05mm
-- Motor bracket motor support: Nema 23 stepper motor
+- Motor:
+  - Bracket: Nema 23 stepper motor
+  - Shaft coupling: 8 mm
 - Base plate material: Aluminium alloy
 
 ### Drawings
